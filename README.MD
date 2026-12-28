@@ -1,6 +1,6 @@
 # Android tablet as a car head unit
 
-** edit: I apparently have 2 repos going... https://github.com/honeybugserial/Magisk-Module-for-Bluetooth-Reciever-AVRCP
+** edit: I apparently have 2 repos going... https://github.com/honeybugserial/Magisk-Module-for-Bluetooth-Reciever-AVRCP **
 
 Set up a rooted Android tablet as a car head unit:
 
