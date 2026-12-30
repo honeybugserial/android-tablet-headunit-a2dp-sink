@@ -107,3 +107,6 @@ Pair again like this after any change to the module, the mode or the Bluetooth v
 
 - **Wired:** no root needed. The tablet needs USB host mode.
 - **Wireless:** see the project's page for the options.
+
+
+[![Hits](https://hits.sh/github.com/honeybugserial/android-tablet-headunit-a2dp-sink.svg)](https://hits.sh/github.com/honeybugserial/android-tablet-headunit-a2dp-sink/)
